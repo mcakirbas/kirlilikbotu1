@@ -1,0 +1,1 @@
+Ben bu proje için yeni bir dal oluşturdum.Bu dalın ismi master ve bu dalda bu projenin farklı yönlerini gösterceğim.
